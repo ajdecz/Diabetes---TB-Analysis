@@ -62,4 +62,3 @@ The data are a harmonized compilation by Z. Javed, *TB-Diabetes Blood RNA-seq: I
 
 - **GSE181143 (MSTDI).** Queiroz, Vinhaes et al. (2023), *Scientific Reports* 13:7769.
 - **GSE114192 (TANDEM).** Eckold et al. (2021), *Clinical Infectious Diseases* 72(1):69–78.
-# Diabetes---TB-Analysis
