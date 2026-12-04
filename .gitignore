@@ -1,0 +1,22 @@
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Quarto build artifacts
+.quarto/
+report_files/
+*.tex
+*.log
+
+# Saved traces and large intermediates
+*.nc
+
+# Precomputed results not used by the analysis
+data/de_results.csv
+data/gsea_hallmark.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,14 @@
+name: bayes-tb
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pymc=5.28
+  - arviz<1
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - seaborn
+  - ipykernel
+  - ipywidgets
